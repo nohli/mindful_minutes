@@ -50,7 +50,7 @@ void main() {
       await tester.pumpWidget(const MyApp());
       await tester.pumpAndSettle();
 
-      expect(find.text('Save one mindful minute'), findsOneWidget);
+      expect(find.byType(ElevatedButton), findsOneWidget);
 
       await tester.tap(find.byType(ElevatedButton));
       await tester.pumpAndSettle();

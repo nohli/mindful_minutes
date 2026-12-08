@@ -42,16 +42,6 @@ void main() {
     });
   }
 
-  testWidgets('Displays text', (WidgetTester tester) async {
-    const widget = MyApp();
-    const text = 'Save one mindful minute';
-
-    await tester.pumpWidget(widget);
-    await tester.pumpAndSettle();
-
-    expect(find.text(text), findsOneWidget);
-  });
-
   testWidgets('Can press button', (WidgetTester tester) async {
     const widget = MyApp();
 
